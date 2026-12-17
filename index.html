@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Royal Sowdaa Homefoods | Homemade masalas, millet mixes and batters in Coimbatore</title>
+<meta name="claude:search" content="Website for Royal Sowdaa Homefoods, a Coimbatore home kitchen selling handmade masala powders, millet health mixes, flours, batters, laddus and savouries. Visitors browse the range, see masala prices and order on WhatsApp or Amazon. Deep maroon and cream, ornamental and warm, like a traditional sweet shop.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F8EBCB;--surface:#FFF5DD;--ink:#5E1B2B;--maroon:#7B2A3B;--deep:#4A0F1E;--rose:#B38E80;--cream:#F8EBCB;--line:#7B2A3B55;
+--display:'Cinzel','Trajan Pro',Georgia,serif;--body:'Cormorant Garamond',Georgia,serif;--script:'Pinyon Script','Snell Roundhand',cursive;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2E0812;--surface:#3F0E1C;--ink:#F8EBCB;--maroon:#E6C9B8;--deep:#230610;--line:#F8EBCB44}}
+:root[data-theme="dark"]{--bg:#2E0812;--surface:#3F0E1C;--ink:#F8EBCB;--maroon:#E6C9B8;--deep:#230610;--line:#F8EBCB44}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.2rem;line-height:1.65}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:var(--display);font-weight:700;margin:0;line-height:1.2}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);text-align:center;color:var(--maroon)}
+.script{font-family:var(--script);font-weight:400}
+.sub{text-align:center;max-width:36rem;margin:.6rem auto 2.2rem}
+section{padding:4.5rem 0}
+
+/* hero */
+.hero{background:var(--deep);color:var(--cream);padding:1.25rem 0}
+.frame{margin:0 auto;max-width:1040px;border:1px solid var(--cream);outline:1px solid var(--cream);outline-offset:-7px;padding:4rem 1.5rem 3.5rem;text-align:center;position:relative}
+.frame::before,.frame::after{content:"❦";position:absolute;font-size:1.6rem;color:var(--cream);background:var(--deep);padding:0 .5rem;left:50%;transform:translateX(-50%)}
+.frame::before{top:-1.1rem}.frame::after{bottom:-1.1rem;transform:translateX(-50%) rotate(180deg)}
+.mono{width:150px;height:150px;margin:0 auto 1rem;display:block}
+.hero h1{font-size:clamp(2.2rem,7vw,4.2rem);letter-spacing:.06em}
+.hero .script{font-size:clamp(2rem,6vw,3.2rem);margin:-.2rem 0 .4rem;color:var(--cream)}
+.tag{font-family:var(--display);font-size:1.15rem;margin:1rem 0 .5rem}
+.promise{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin:1.4rem 0 2rem;padding:0;list-style:none}
+.promise li{border:1px solid var(--cream);border-radius:99px;padding:.25rem 1rem;font-size:1.05rem}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center}
+.btn{display:inline-block;padding:.75rem 1.6rem;border-radius:99px;font-family:var(--display);font-size:.95rem;text-decoration:none;border:1.5px solid var(--cream);transition:background .2s,color .2s}
+.btn.solid{background:var(--cream);color:var(--deep)}
+.btn.solid:hover{background:var(--rose)}
+.btn.ghost:hover{background:#ffffff1f}
+
+/* range */
+.range{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.range div{padding:1.4rem 1.3rem;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.range h3{font-size:1.05rem;color:var(--maroon);margin-bottom:.3rem}
+.range p{margin:0;font-size:1.1rem}
+
+/* products as little labels */
+.masala{background:var(--surface)}
+.labels{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.4rem}
+.label{background:var(--deep);color:var(--cream);display:flex;flex-direction:column;border-radius:4px;overflow:hidden}
+.label .top{padding:1.5rem 1rem 1.2rem;text-align:center;border-bottom:1px solid var(--cream)}
+.label .top small{display:block;font-family:var(--script);font-size:1.5rem;line-height:1}
+.label h3{font-size:1.25rem;margin-top:.5rem}
+.label .bot{background:#B38E80;color:#3A0A15;padding:1rem;flex:1;display:flex;flex-direction:column;gap:.6rem}
+.label .bot p{margin:0;font-size:1.02rem;line-height:1.4;flex:1}
+.row{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.price{font-family:var(--display);font-weight:700;border:1.5px solid #3A0A15;border-radius:99px;padding:.1rem .8rem}
+.label .order{font-family:var(--display);font-size:.85rem;font-weight:700;color:#3A0A15}
+.note{text-align:center;margin-top:1.8rem}
+.note a{font-weight:600}
+
+/* services */
+.serve{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2.5rem}
+.serve h3{font-size:1.15rem;color:var(--maroon);padding-bottom:.5rem;border-bottom:2px solid var(--maroon);margin-bottom:.8rem}
+.serve p{margin:0}
+
+/* contact */
+.contact{background:var(--deep);color:var(--cream);text-align:center}
+.contact h2{color:var(--cream)}
+.contact .script{font-size:2.6rem;line-height:1;margin-bottom:.4rem}
+.reach{list-style:none;margin:2rem auto;padding:0;max-width:30rem;text-align:left}
+.reach li{padding:.7rem 0;border-bottom:1px solid #F8EBCB44;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.reach b{font-family:var(--display);font-size:.9rem}
+footer{background:var(--deep);color:var(--rose);text-align:center;padding:1.2rem;font-size:1rem}
+@media (prefers-reduced-motion:no-preference){.hero .mono{animation:rise 1.2s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="frame">
+  <svg class="mono" viewBox="0 0 150 150" role="img" aria-label="Royal Sowdaa RS monogram">
+   <path d="M75 8a67 67 0 1 0 58 100" fill="none" stroke="#F8EBCB" stroke-width="4" stroke-linecap="round"/>
+   <text x="75" y="96" text-anchor="middle" font-family="Pinyon Script,cursive" font-size="78" fill="#F8EBCB">RS</text>
+  </svg>
+  <h1>Royal Sowdaa</h1>
+  <div class="script">homemade foods</div>
+  <p class="tag">Wholesome. Homely. Handmade!</p>
+  <p>Masalas, millet mixes, batters and sweets, made in our Coimbatore kitchen the way they’re made at home.</p>
+  <ul class="promise"><li>100% homemade</li><li>No preservatives</li><li>Packed with love</li></ul>
+  <div class="btns">
+   <a class="btn solid" href="https://wa.me/919486871373?text=Hi%20Royal%20Sowdaa%2C%20I%20would%20like%20to%20place%20an%20order" target="_blank" rel="noopener">Order on WhatsApp</a>
+   <a class="btn ghost" href="https://www.amazon.in/s?k=ROYAL+SOWDAA" target="_blank" rel="noopener">Shop on Amazon</a>
+  </div>
+ </div>
+</header>
+
+<main>
+<section id="range">
+ <div class="wrap">
+  <h2>From our kitchen</h2>
+  <p class="sub">Traditional recipes and fresh ingredients, ground, roasted and mixed in small batches.</p>
+  <div class="range">
+   <div><h3>Masalas</h3><p>Spice blends made at home, from rasam to sambar.</p></div>
+   <div><h3>Millet Health Mix</h3><p>Nutritious, tasty blends for everyday cooking.</p></div>
+   <div><h3>Batters</h3><p>All types, ready for your idli and dosa mornings.</p></div>
+   <div><h3>Flours</h3><p>Ground with care for your recipes.</p></div>
+   <div><h3>Healthy Laddus</h3><p>Sweet treats made with brown sugar.</p></div>
+   <div><h3>Savouries</h3><p>Murukku, mixture and more crunchy delights.</p></div>
+   <div><h3>Homemade Meals</h3><p>Monthly subscription meals, delivered fresh.</p></div>
+   <div><h3>Festive Specials</h3><p>Made to order for every celebration.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="masalas" class="masala">
+ <div class="wrap">
+  <h2>Our masala powders</h2>
+  <p class="sub">Every pack is 100 g, made with whole ingredients and nothing added to preserve them. Best within 6 months of making.</p>
+  <div class="labels">
+   <article class="label"><div class="top"><small>Royal Sowdaa</small><h3>Turmeric Powder</h3></div><div class="bot"><p>100% pure turmeric.</p><div class="row"><span class="price">₹169</span><a class="order" href="https://wa.me/919486871373?text=Hi%20Royal%20Sowdaa%2C%20I%20want%20to%20order%20Turmeric%20Powder" target="_blank" rel="noopener">Order</a></div></div></article>
+   <article class="label"><div class="top"><small>Royal Sowdaa</small><h3>Coriander Powder</h3></div><div class="bot"><p>Dry roasted coriander.</p><div class="row"><span class="price">₹169</span><a class="order" href="https://wa.me/919486871373?text=Hi%20Royal%20Sowdaa%2C%20I%20want%20to%20order%20Coriander%20Powder" target="_blank" rel="noopener">Order</a></div></div></article>
+   <article class="label"><div class="top"><small>Royal Sowdaa</small><h3>Rasam Powder</h3></div><div class="bot"><p>Coriander seeds, cumin, black pepper, dry red chillies, toor dal, fenugreek, chana dal, curry leaves, turmeric.</p><div class="row"><span class="price">₹179</span><a class="order" href="https://wa.me/919486871373?text=Hi%20Royal%20Sowdaa%2C%20I%20want%20to%20order%20Rasam%20Powder" target="_blank" rel="noopener">Order</a></div></div></article>
+   <article class="label"><div class="top"><small>Royal Sowdaa</small><h3>Sambar Powder</h3></div><div class="bot"><p>Coriander seeds, dry red chillies, toor dal, chana dal, urad dal, pepper, cumin, curry leaves.</p><div class="row"><span class="price">₹169</span><a class="order" href="https://wa.me/919486871373?text=Hi%20Royal%20Sowdaa%2C%20I%20want%20to%20order%20Sambar%20Powder" target="_blank" rel="noopener">Order</a></div></div></article>
+   <article class="label"><div class="top"><small>Royal Sowdaa</small><h3>Idli Chilly Powder</h3></div><div class="bot"><p>Urad dal, chana dal, dried red chilly, sesame seeds, asafoetida, oil, curry leaves, garlic.</p><div class="row"><span class="price">₹169</span><a class="order" href="https://wa.me/919486871373?text=Hi%20Royal%20Sowdaa%2C%20I%20want%20to%20order%20Idli%20Chilly%20Powder" target="_blank" rel="noopener">Order</a></div></div></article>
+  </div>
+  <p class="note">Looking for millet mixes, batters or laddus? <a href="https://wa.me/919486871373?text=Hi%20Royal%20Sowdaa%2C%20please%20share%20your%20full%20product%20list" target="_blank" rel="noopener">Message us for today’s list</a>.</p>
+ </div>
+</section>
+
+<section id="occasions">
+ <div class="wrap">
+  <h2>For your table and your occasions</h2>
+  <p class="sub">Beyond the shelf, we cook to order.</p>
+  <div class="serve">
+   <div><h3>Party orders</h3><p>Custom orders and catering for small events, perfect for 20 to 25 people.</p></div>
+   <div><h3>Gifting hampers</h3><p>Masalas, sweets and savouries packed with love, ready to give at festivals and celebrations.</p></div>
+   <div><h3>Monthly meals</h3><p>Subscribe to homemade lunches and enjoy home-style food on the days you can’t cook.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="contact" class="contact">
+ <div class="wrap">
+  <div class="script">Let’s talk food</div>
+  <h2>Place an order</h2>
+  <p class="sub">The quickest way to reach us is WhatsApp. Tell us what you’d like and when you need it.</p>
+  <ul class="reach">
+   <li><b>Phone and WhatsApp</b><a href="tel:+919486871373">+91 94868 71373</a></li>
+   <li><b>Instagram</b><a href="https://www.instagram.com/royal_sowdaa" target="_blank" rel="noopener">@royal_sowdaa</a></li>
+   <li><b>Email</b><a href="mailto:royalsowdaafoods@gmail.com">royalsowdaafoods@gmail.com</a></li>
+   <li><b>Kitchen</b><span>Ramanathapuram, Coimbatore 641045</span></li>
+  </ul>
+  <div class="btns">
+   <a class="btn solid" href="https://wa.me/919486871373?text=Hi%20Royal%20Sowdaa%2C%20I%20would%20like%20to%20place%20an%20order" target="_blank" rel="noopener">Order on WhatsApp</a>
+   <a class="btn ghost" href="https://www.amazon.in/s?k=ROYAL+SOWDAA" target="_blank" rel="noopener">Shop on Amazon</a>
+  </div>
+ </div>
+</section>
+</main>
+<footer>Royal Sowdaa homemade foods. Wholesome. Homely. Handmade.</footer>
+</body>
+</html>
